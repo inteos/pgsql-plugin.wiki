@@ -70,3 +70,21 @@ pgsql.conf file for restore:
     DIRHOST = <director.address>
     DIRPORT = <director.service.port>
     DIRPASSWD = <director.connection.password>
+
+and valid bacula console resource in bacula-dir.conf:
+
+    #
+    # Restricted console used for client initiated restore
+    #
+    Console {
+       Name = <name.of.bacula.client>
+       Password = <console.password>
+       CommandACL = restore,.filesets,wait
+       ClientACL = <name.of.bacula.client>
+       CatalogACL = <bacula.catalog>       # it is not pgsql catalog database
+       WhereACL = "*all*"
+       JobACL = <job.names.for.pgsql.backup.and.pgsql.archbackup>
+       PoolACL = <pool.names.of.pgsql.backup.and.pgsql.archbackup>
+       StorageACL = <bacula.sd.name>
+       FileSetACL = <fileset.name.of.pgsql.db.backup>,<and.pgsql.archbackup>
+    }
