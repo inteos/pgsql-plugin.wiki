@@ -1,6 +1,6 @@
 # Welcome to the pgsql-plugin wiki!
 
-# Bacula PostgreSQL Plugin   PGSQL FD
+# Bacula PostgreSQL Plugin
 
 Bacula PostgreSQL Plugin is a utility which support a backup and restore of [PostgreSQL](www.postgresql.org) database with [Bacula](www.bacula.org) network backup system. PGSQL-FD Plugin loads into a Bacula File Daemon using a Bacula Plugin API. It is a first fully functional and publicly available Bacula File Daemon Plugin. Plugin support an online (Hot) backup of database files and database transaction logs (WAL) archiving (with pgsql-archlog) and backup. With online database and transaction logs backup plugin can perform [Poin-In-Time-Restore](http://www.postgresql.org/docs/9.2/static/continuous-archiving.html#BACKUP-PITR-RECOVERY) up to a single selected transaction or date/time. Database recovery is performed fully automatic with dedicated pgsql-restore utility.
 
