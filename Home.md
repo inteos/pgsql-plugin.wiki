@@ -12,9 +12,8 @@ For successful build you should choose a proper Makefile based on your Operating
 
 is where your Bacula source code is available relative to '..' directory.
 
-`plugindir = /opt/bacula/plugins`
-
-`sbindir = /opt/bacula/bin`
+> plugindir = /opt/bacula/plugins
+> sbindir = /opt/bacula/bin
 
 `libdir = /opt/bacula/lib64`
 
