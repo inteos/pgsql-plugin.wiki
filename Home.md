@@ -44,22 +44,23 @@ pgsql.conf file for backup:
     ARCHCLIENT = <name.of.archived.client>
 
 pgsql.conf file for restore:
-`#
-`# Config file for pgsql plugin
-`#
-`PGDATA = <pg.data.cluster.path>
-`PGHOST = <path.to.sockets.directory>
-`PGPORT = <socket.'port'>`
-`PGSTART = <pg_ctl.command.location.and.options>`
-`PGSTOP = <pg_ctl.command.location.and.options>`
-`CATDB = <catalog.db.name>`
-`CATDBHOST = <catalog.db.host>`
-`CATDBPORT = <catalog.db.port>`
-`CATUSER = <catalog.db.user>`
-`CATPASSWD = <catalog.db.password>`
-`ARCHDEST = <destination.of.archived.wal's.path>`
-`ARCHCLIENT = <name.of.archived.client>`
-`DIRNAME = <director.name>`
-`DIRHOST = <director.address>`
-`DIRPORT = <director.service.port>`
-`DIRPASSWD = <director.connection.password>`
+
+    #
+    # Config file for pgsql plugin
+    #
+    PGDATA = <pg.data.cluster.path>
+    PGHOST = <path.to.sockets.directory>
+    PGPORT = <socket.'port'>
+    PGSTART = <pg_ctl.command.location.and.options>
+    PGSTOP = <pg_ctl.command.location.and.options>
+    CATDB = <catalog.db.name>
+    CATDBHOST = <catalog.db.host>
+    CATDBPORT = <catalog.db.port>
+    CATUSER = <catalog.db.user>
+    CATPASSWD = <catalog.db.password>
+    ARCHDEST = <destination.of.archived.wal's.path>
+    ARCHCLIENT = <name.of.archived.client>
+    DIRNAME = <director.name>
+    DIRHOST = <director.address>
+    DIRPORT = <director.service.port>
+    DIRPASSWD = <director.connection.password>
