@@ -21,11 +21,13 @@ are where you want to install pgsql plugin and utilities.
 
 Next you need to configure and compile Bacula, because plugin compilation require this.
 Then finally standard:
+
     $ make clean
     $ make all
     $ sudo make install 
 
 pgsql.conf file for backup:
+
     #
     # Config file for pgsql plugin
     #
