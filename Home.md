@@ -12,7 +12,7 @@ PGSQL-FD Plugin was funded and developed by [Inteos Sp. z o.o.](http://www.inteo
 - PostgreSQL development library - libpq-dev
 
 ## INSTALL:
-- All about building and installing Inteos PGSQL Plugin you can find on Install page.
+- All about building and installing Inteos PGSQL Plugin you can find on [Install](inteos/pgsql-plugin/wiki/Install) page.
 
 pgsql.conf file for backup:
 
