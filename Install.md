@@ -1,4 +1,3 @@
-## INSTALL:
 For successful build you should choose a proper Makefile based on your Operating System. You can choose from: Linux, OSX and Solaris. Next you need to setup a Makefile variables inside selected makefile:
 
     BACULASRC = bacula.enterprise.git
