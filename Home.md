@@ -13,19 +13,19 @@ PGSQL-FD Plugin was funded and developed by [Inteos Sp. z o.o.](http://www.inteo
 - PostgreSQL catalog database - recommended Bacula catalog
 
 ## Installation:
-- All about building and installing Inteos PGSQL Plugin you can find on [Install](wiki/Install) page.
+- All about building and installing Inteos PGSQL Plugin you can find on [Install](/inteos/pgsql-plugin/wiki/Install) page.
 
 ## Configuration:
-- Required pre configuration steps on PostgreSQL catalog database (Bacula catalog) you can find on [Catalog configuration](wiki/Catalog-configuration) page.
-- Plugin configuration file is described on [Configuration files](wiki/Configuration-files) page.
-- Bacula [FileSet configuration](wiki/FileSet-configuration).
+- Required pre configuration steps on PostgreSQL catalog database (Bacula catalog) you can find on [Catalog configuration](/inteos/pgsql-plugin/wiki/Catalog-configuration) page.
+- Plugin configuration file is described on [Configuration files](/inteos/pgsql-plugin/wiki/Configuration-files) page.
+- Bacula [FileSet configuration](/inteos/pgsql-plugin/wiki/FileSet-configuration).
 
 ## Backup:
-- PostgreSQL instance WAL archiving configuration.
-- Archived WAL Bacula backup Job.
-- PostgreSQL database files Bacula backup Job. 
+- PostgreSQL instance WAL [archiving configuration](/inteos/pgsql-plugin/wiki/Archiving-configuration) page.
+- Archived WAL [Bacula backup Job](/inteos/pgsql-plugin/wiki/Archive-backup) page.
+- PostgreSQL [database files Bacula backup Job](/inteos/pgsql-plugin/wiki/Database-backup) page.
 
 ## Restore:
-- Bacula console resource configuration.
-- Automatic Point-In-Time-Recovery with pgsql-restore.
-- Manual recovery.
+- Bacula [console resource configuration](/inteos/pgsql-plugin/wiki/Console-resource).
+- Automatic [Point-In-Time-Recovery with pgsql-restore](/inteos/pgsql-plugin/wiki/Automatic-recovery).
+- [Manual recovery](/inteos/pgsql-plugin/wiki/Manual-recovery).
