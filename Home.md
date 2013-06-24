@@ -13,11 +13,11 @@ PGSQL-FD Plugin was funded and developed by [Inteos Sp. z o.o.](http://www.inteo
 - PostgreSQL catalog database - recommended Bacula catalog
 
 ## Installation:
-- All about building and installing Inteos PGSQL Plugin you can find on [Install](inteos/pgsql-plugin/wiki/Install) page.
+- All about building and installing Inteos PGSQL Plugin you can find on [Install](wiki/Install) page.
 
 ## Configuration:
-- Required pre configuration steps on PostgreSQL catalog database (Bacula catalog) you can find on [Catalog configuration](inteos/pgsql-plugin/wiki/Catalog-configuration) page.
-- Plugin configuration file is described on [Configuration files](inteos/pgsql-plugin/wiki/Configuration-files) page.
+- Required pre configuration steps on PostgreSQL catalog database (Bacula catalog) you can find on [Catalog configuration](wiki/Catalog-configuration) page.
+- Plugin configuration file is described on [Configuration files](wiki/Configuration-files) page.
 
 ## Backup:
 - TBD
