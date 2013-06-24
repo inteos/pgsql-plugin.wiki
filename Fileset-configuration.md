@@ -1,4 +1,4 @@
-asd
+FileSet example for PGSQL database files backup.
 
     File Set {
       Name = "FileSetPostgreSQLDBSet01"
@@ -8,6 +8,7 @@ asd
       }
     }
 
+The parameter: /opt/bacula/etc/pgsql.conf in the Plugin definition is the name of the PGSQL-FD configuration file described at []. 
 asd
 
     File Set {
