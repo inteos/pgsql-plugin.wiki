@@ -18,9 +18,14 @@ PGSQL-FD Plugin was funded and developed by [Inteos Sp. z o.o.](http://www.inteo
 ## Configuration:
 - Required pre configuration steps on PostgreSQL catalog database (Bacula catalog) you can find on [Catalog configuration](wiki/Catalog-configuration) page.
 - Plugin configuration file is described on [Configuration files](wiki/Configuration-files) page.
+- Bacula [FileSet configuration](wiki/FileSet-configuration).
 
 ## Backup:
-- TBD
+- PostgreSQL instance WAL archiving configuration.
+- Archived WAL Bacula backup Job.
+- PostgreSQL database files Bacula backup Job. 
 
 ## Restore:
-- TBD
+- Bacula console resource configuration.
+- Automatic Point-In-Time-Recovery with pgsql-restore.
+- Manual recovery.
