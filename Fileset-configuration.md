@@ -8,7 +8,7 @@ FileSet example for PGSQL database files backup.
       }
     }
 
-The parameter: /opt/bacula/etc/pgsql.conf in the Plugin definition is the name of the PGSQL-FD configuration file described at [Configuration files](wiki/Configuration-files) page.
+The parameter: /opt/bacula/etc/pgsql.conf in the Plugin definition is the name of the PGSQL-FD configuration file described at [Configuration files](/inteos/pgsql-plugin/wiki/Configuration-files) page.
  
 FileSet example for PGSQL archived WAL files backup.
 
