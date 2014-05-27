@@ -17,3 +17,5 @@ Then finally standard:
     $ make clean
     $ make all
     $ sudo make install 
+
+After make install you should have a plugin (pgsql-fd.so) and related utilities (pgsql-archlog, pgsql-restore) installed on $plugindir and $sbindir. At $confdir you should get an example config file - pgsql.conf. Before usage you should edit this file for your requirements.
