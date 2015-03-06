@@ -1,17 +1,17 @@
 For successful build you should choose a proper Makefile based on your Operating System. You can choose from: Linux, OSX and Solaris. Next you need to setup a Makefile variables inside selected makefile:
 
-    BAREOSSRC = bareos.enterprise.git
+    BACULASRC = bacula.enterprise.git
 
-is where your Bareos source code is available relative to '..' directory.
+is where your Bacula source code is available relative to '..' directory.
 
-    plugindir = /opt/bareos/plugins
-    sbindir = /opt/bareos/bin
-    libdir = /opt/bareos/lib64
-    confdir = /opt/bareos/etc
+    plugindir = /opt/bacula/plugins
+    sbindir = /opt/bacula/bin
+    libdir = /opt/bacula/lib64
+    confdir = /opt/bacula/etc
 
 are where you want to install pgsql plugin and utilities.
 
-Next you need to configure and compile Bareos, because plugin compilation require this.
+Next you need to configure and compile Bacula, because plugin compilation require this.
 Then finally standard:
 
     $ make clean
